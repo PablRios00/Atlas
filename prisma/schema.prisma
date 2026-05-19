@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model HistoryCache {
+  id           String   @id @default(cuid())
+  lat          Float
+  lng          Float
+  year         Int
+  locationName String
+  narration    String
+  createdAt    DateTime @default(now())
+
+  @@unique([lat, lng, year])
+  @@index([year])
+}
+
+model SharedMoment {
+  id           String   @id @default(cuid())
+  lat          Float
+  lng          Float
+  year         Int
+  locationName String
+  slug         String   @unique
+  createdAt    DateTime @default(now())
+
+  @@index([year])
+}

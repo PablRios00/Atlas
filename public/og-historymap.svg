@@ -1,0 +1,11 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#08111f"/>
+  <path d="M0 460C130 394 246 424 375 365C522 298 573 180 725 197C870 213 911 330 1043 327C1121 326 1165 286 1200 247V630H0V460Z" fill="#17324f"/>
+  <path d="M80 188C183 146 247 160 331 205C428 256 503 263 611 217C760 154 864 130 1025 171C1099 190 1155 191 1200 177" stroke="#D8A936" stroke-width="3" opacity=".55"/>
+  <circle cx="792" cy="214" r="12" fill="#D8A936"/>
+  <circle cx="318" cy="205" r="10" fill="#F97316"/>
+  <circle cx="1018" cy="171" r="10" fill="#7C3AED"/>
+  <text x="88" y="262" fill="#F8FAFC" font-family="Georgia, serif" font-size="86" font-weight="700">HistoryMap</text>
+  <text x="92" y="326" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="30">Explore history as a living world map</text>
+  <text x="92" y="408" fill="#D8A936" font-family="Arial, sans-serif" font-size="22" letter-spacing="7">AI HISTORICAL ATLAS</text>
+</svg>
